@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:06:07+09:00",
+  "generated_at": "2026-11-29T23:42:25+09:00",
   "window": {
     "from": "2026-10-01",
     "to": "2027-05-31"
@@ -92,7 +92,7 @@
       "color": "#3F9E5A",
       "official_url": "https://websunday.net/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-18"
+      "last_confirmed_on": "2026-11-29"
     },
     {
       "id": "shonen_champion",
@@ -101,9 +101,9 @@
       "initials": "CH",
       "publisher": "秋田書店",
       "color": "#C9772A",
-      "official_url": "https://www.akitashoten.co.jp/w-champion",
-      "source_health": "stale",
-      "last_confirmed_on": "2026-11-16"
+      "official_url": "https://magazines.akitashoten.co.jp/w-champion",
+      "source_health": "ok",
+      "last_confirmed_on": "2026-11-29"
     },
     {
       "id": "young_jump",
@@ -145,9 +145,9 @@
       "initials": "YC",
       "publisher": "秋田書店",
       "color": "#6B8E23",
-      "official_url": "https://www.akitashoten.co.jp/youngchampion",
+      "official_url": "https://magazines.akitashoten.co.jp/youngchampion",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-10"
+      "last_confirmed_on": "2026-11-29"
     },
     {
       "id": "gekkan_shonen_magazine",
@@ -167,7 +167,7 @@
       "initials": "GC",
       "publisher": "秋田書店",
       "color": "#A0522D",
-      "official_url": "https://www.akitashoten.co.jp/m-champion",
+      "official_url": "https://magazines.akitashoten.co.jp/m-champion",
       "source_health": "ok",
       "last_confirmed_on": "2026-11-07"
     },
@@ -1424,9 +1424,16 @@
       "edition": "print",
       "date": "2026-11-26",
       "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
+      "status": "confirmed",
+      "issue_label": "52号",
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
+          "quote": "\\\",\\\"$L1d\\\",null,{\\\"magazineData\\\":{\\\"id\\\":\\\"3253qwodn2f\\\",\\\"createdAt\\\":\\\"2026-11-19T15:03:34.317Z\\\",\\\"updatedAt\\\":\\\"2026-11-27T15:03:27.460Z\\\",\\\"publishedAt\\\":\\\"2026-11-19T15:03:34.317Z\\\",\\\"revisedAt\\\":\\\"2026-11-27T15:03:27.460Z\\\",\\\"contentsTemplate\\\":null,\\\"issueDetail\\\":{\\\"fieldId\\\":\\\"issueDetail\\\",\\\"year\\\":2026,\\\"issueNumber\\\":\\\"No.52\\\",\\\"issueNumberPattern\\\":[\\\"No\\\"]},\\\"issueNumber\\\":\\\"No.52\\\",\\\"publishDate\\\":\\\"2026-11-25T15:00:00.000Z\\\",\\\"price\\\":400,\\\"c",
+          "fetched_at": "2026-11-29T23:42:08+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_jump",
@@ -1548,18 +1555,32 @@
       "edition": "print",
       "date": "2026-12-02",
       "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
+      "status": "confirmed",
+      "issue_label": "1号",
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://websunday.net/sunday/next/",
+          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2027年 1 号 12月2日（水） 発売 ●価格：380円（税込） 名探偵コナン",
+          "fetched_at": "2026-11-29T23:42:06+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_champion",
       "edition": "print",
       "date": "2026-12-03",
       "kind": "normal",
-      "status": "predicted",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
+          "quote": "thor\\\":\\\"石黒正数\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2026-12-02T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-11-29T23:42:08+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_jump",
@@ -1668,9 +1689,16 @@
       "edition": "print",
       "date": "2026-12-08",
       "kind": "normal",
-      "status": "predicted",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/youngchampion/latest",
+          "quote": "r\\\":\\\"サレンダー橋本\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2026-12-07T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-11-29T23:42:13+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "bessatsu_shonen_magazine",
