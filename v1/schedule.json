@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:05:06+09:00",
+  "generated_at": "2026-12-02T23:43:19+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -77,7 +77,7 @@
       "color": "#2F6FB5",
       "official_url": "https://shonenmagazine.com/smaga",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-25"
+      "last_confirmed_on": "2026-12-02"
     },
     {
       "id": "shonen_sunday",
@@ -88,7 +88,7 @@
       "color": "#3F9E5A",
       "official_url": "https://websunday.net/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-29"
+      "last_confirmed_on": "2026-12-02"
     },
     {
       "id": "shonen_champion",
@@ -1084,28 +1084,52 @@
       "magazine_id": "shonen_magazine",
       "edition": "digital",
       "date": "2026-12-09",
-      "kind": "normal",
-      "status": "predicted",
+      "kind": "combined",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "covers_until": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://shonenmagazine.com/smaga",
+          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 2・3合併号 12月09日（水）発売予定！ \"> 運営会社 プライバシーポリ",
+          "fetched_at": "2026-12-02T23:42:56+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_magazine",
       "edition": "print",
       "date": "2026-12-09",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "combined",
+      "status": "confirmed",
+      "issue_label": "2・3合併号",
+      "shift_reason": null,
+      "covers_until": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://shonenmagazine.com/smaga",
+          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 2・3合併号 12月09日（水）発売予定！ \"> 運営会社 プライバシーポリ",
+          "fetched_at": "2026-12-02T23:42:56+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_sunday",
       "edition": "print",
       "date": "2026-12-09",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "combined",
+      "status": "confirmed",
+      "issue_label": "2・3合併号",
+      "shift_reason": null,
+      "covers_until": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://websunday.net/sunday/next/",
+          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2027年 2-3 合併号 12月9日（水） 発売 ●特別価格：400円（税込） new-",
+          "fetched_at": "2026-12-02T23:43:00+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_champion",
@@ -1172,28 +1196,55 @@
       "magazine_id": "shonen_magazine",
       "edition": "digital",
       "date": "2026-12-16",
-      "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "skip",
+      "status": "confirmed",
+      "skip_reason": "combined",
+      "skip_note": "次号告知（2026-12-09 発売）から自動導出",
+      "resumes_on": "2026-12-23",
+      "resumes_unknown_reason": null,
+      "sources": [
+        {
+          "url": "https://shonenmagazine.com/smaga",
+          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 2・3合併号 12月09日（水）発売予定！ \"> 運営会社 プライバシーポリ",
+          "fetched_at": "2026-12-02T23:42:56+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_magazine",
       "edition": "print",
       "date": "2026-12-16",
-      "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "skip",
+      "status": "confirmed",
+      "skip_reason": "combined",
+      "skip_note": "次号告知（2026-12-09 発売）から自動導出",
+      "resumes_on": "2026-12-23",
+      "resumes_unknown_reason": null,
+      "sources": [
+        {
+          "url": "https://shonenmagazine.com/smaga",
+          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 2・3合併号 12月09日（水）発売予定！ \"> 運営会社 プライバシーポリ",
+          "fetched_at": "2026-12-02T23:42:56+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_sunday",
       "edition": "print",
       "date": "2026-12-16",
-      "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "skip",
+      "status": "confirmed",
+      "skip_reason": "combined",
+      "skip_note": "次号告知（2026-12-09 発売）から自動導出",
+      "resumes_on": "2026-12-23",
+      "resumes_unknown_reason": null,
+      "sources": [
+        {
+          "url": "https://websunday.net/sunday/next/",
+          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2027年 2-3 合併号 12月9日（水） 発売 ●特別価格：400円（税込） new-",
+          "fetched_at": "2026-12-02T23:43:00+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_champion",
@@ -3837,22 +3888,6 @@
     },
     {
       "magazine_id": "shonen_jump",
-      "edition": "all",
-      "window_kind": "new_year",
-      "from": "2026-12-14",
-      "to": "2027-01-18",
-      "note": "例年この年末年始に合併号のため1〜2週お休みがあります（どの週かは未確定）"
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "all",
-      "window_kind": "new_year",
-      "from": "2026-12-14",
-      "to": "2027-01-18",
-      "note": "例年この年末年始に合併号のため1〜2週お休みがあります（どの週かは未確定）"
-    },
-    {
-      "magazine_id": "shonen_sunday",
       "edition": "all",
       "window_kind": "new_year",
       "from": "2026-12-14",
