@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:43:19+09:00",
+  "generated_at": "2026-12-04T04:09:48+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -99,7 +99,7 @@
       "color": "#C9772A",
       "official_url": "https://magazines.akitashoten.co.jp/w-champion",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-29"
+      "last_confirmed_on": "2026-12-04"
     },
     {
       "id": "young_jump",
@@ -154,7 +154,7 @@
       "color": "#4B6CB7",
       "official_url": "https://gmaga.co/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-06"
+      "last_confirmed_on": "2026-12-04"
     },
     {
       "id": "gekkan_shonen_champion",
@@ -165,7 +165,7 @@
       "color": "#A0522D",
       "official_url": "https://magazines.akitashoten.co.jp/m-champion",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-07"
+      "last_confirmed_on": "2026-12-04"
     },
     {
       "id": "bessatsu_shonen_magazine",
@@ -187,7 +187,7 @@
       "color": "#C4553F",
       "official_url": "https://jumpsq.shueisha.co.jp/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-04"
+      "last_confirmed_on": "2026-12-04"
     }
   ],
   "releases": [
@@ -915,7 +915,7 @@
       "date": "2026-12-03",
       "kind": "normal",
       "status": "confirmed",
-      "issue_label": null,
+      "issue_label": "1号",
       "shift_reason": null,
       "sources": [
         {
@@ -947,7 +947,7 @@
       "date": "2026-12-04",
       "kind": "normal",
       "status": "confirmed",
-      "issue_label": null,
+      "issue_label": "1月特大号",
       "shift_reason": "weekend",
       "shift_note": "12/6(日)のため直前の平日に変更",
       "sources": [
@@ -1136,9 +1136,16 @@
       "edition": "print",
       "date": "2026-12-10",
       "kind": "normal",
-      "status": "predicted",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
+          "quote": "thor\\\":\\\"石黒正数\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2026-12-09T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-12-04T04:09:34+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_jump",
@@ -1449,9 +1456,16 @@
       "edition": "print",
       "date": "2027-01-04",
       "kind": "normal",
-      "status": "unknown",
-      "issue_label": null,
-      "shift_reason": null
+      "status": "confirmed",
+      "issue_label": "2月特大号",
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
+          "quote": "Q.チャンネル ジャンプSQ.20周年 次号予告 ジャンプSQ.2月特大号 1月4日（月）発売!! 毎月４日発売 ◆特別定価 710円",
+          "fetched_at": "2026-12-04T04:09:36+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_jump",
@@ -1485,18 +1499,32 @@
       "edition": "print",
       "date": "2027-01-06",
       "kind": "normal",
-      "status": "unknown",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/m-champion/latest",
+          "quote": "\":\\\"漆原侑来、小田童馬\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2027-01-05T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-12-04T04:09:34+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "gekkan_shonen_magazine",
       "edition": "print",
       "date": "2027-01-06",
       "kind": "normal",
-      "status": "unknown",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://comic-days.com/magazine",
+          "quote": "った件 【68日記 前編】 もっと見る 月刊少年マガジン 毎月6日更新 次回更新日： 2027/01/06 NEW 2026/12/04 更新 D",
+          "fetched_at": "2026-12-04T04:09:44+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_magazine",
