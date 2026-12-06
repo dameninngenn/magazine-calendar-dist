@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:36:35+09:00",
+  "generated_at": "2026-12-07T08:44:15+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -66,7 +66,7 @@
       "color": "#D94F3D",
       "official_url": "https://www.shonenjump.com/j/weeklyshonenjump/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-30"
+      "last_confirmed_on": "2026-12-07"
     },
     {
       "id": "shonen_magazine",
@@ -110,7 +110,7 @@
       "color": "#8E5BB5",
       "official_url": "https://youngjump.jp/magazine/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-30"
+      "last_confirmed_on": "2026-12-07"
     },
     {
       "id": "young_magazine",
@@ -121,7 +121,7 @@
       "color": "#1F8FA0",
       "official_url": "https://yanmaga.jp/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-30"
+      "last_confirmed_on": "2026-12-07"
     },
     {
       "id": "big_comic_spirits",
@@ -132,7 +132,7 @@
       "color": "#B5473F",
       "official_url": "https://bigcomicbros.net/spirits/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-11-30"
+      "last_confirmed_on": "2026-12-07"
     },
     {
       "id": "young_champion",
@@ -1168,9 +1168,16 @@
       "edition": "print",
       "date": "2026-12-14",
       "kind": "normal",
-      "status": "predicted_watch",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://bigcomicbros.net/wp-content/uploads/2026/11/spi2701_jigoyokoku.jpg",
+          "quote": "12月14日死壳！",
+          "fetched_at": "2026-12-07T08:44:10+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_jump",
@@ -1186,18 +1193,32 @@
       "edition": "print",
       "date": "2026-12-14",
       "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "status": "confirmed",
+      "issue_label": "2号",
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
+          "quote": "週の 『さむわんへるつ』 は休載です。 次号のジャンプ情報 2027年 2号 12/14(月)発売 特別定価：350円(税込) ●一部地域",
+          "fetched_at": "2026-12-07T08:43:59+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_magazine",
       "edition": "print",
       "date": "2026-12-14",
       "kind": "normal",
-      "status": "predicted_watch",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://comic-days.com/magazine",
+          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/12/14 NEW 2026/12/07 更新 S",
+          "fetched_at": "2026-12-07T08:44:15+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "shonen_magazine",
@@ -1267,9 +1288,16 @@
       "edition": "print",
       "date": "2026-12-17",
       "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "status": "confirmed",
+      "issue_label": "3号",
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://youngjump.jp/magazine/",
+          "quote": "ーマーズ』 【シリーズ連載】『リアル』 次号No.3は2026年12月17日（木）発売です!! ヤングジャンプ公式サイト 集英",
+          "fetched_at": "2026-12-07T08:44:09+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "big_comic_spirits",
