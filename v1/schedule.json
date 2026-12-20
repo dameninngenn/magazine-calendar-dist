@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:41:51+09:00",
+  "generated_at": "2026-12-21T05:54:30+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -132,7 +132,7 @@
       "color": "#B5473F",
       "official_url": "https://bigcomicbros.net/spirits/",
       "source_health": "ok",
-      "last_confirmed_on": "2026-12-14"
+      "last_confirmed_on": "2026-12-21"
     },
     {
       "id": "young_champion",
@@ -1316,7 +1316,7 @@
       "date": "2026-12-21",
       "kind": "normal",
       "status": "confirmed",
-      "issue_label": null,
+      "issue_label": "3・4合併号",
       "shift_reason": null,
       "sources": [
         {
@@ -1625,9 +1625,16 @@
       "edition": "print",
       "date": "2027-01-04",
       "kind": "normal",
-      "status": "unknown",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://bigcomicbros.net/wp-content/uploads/2026/12/spi270304jigoyokoku.jpg",
+          "quote": "1月4日死壳！",
+          "fetched_at": "2026-12-21T05:54:19+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "jump_sq",
