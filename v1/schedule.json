@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:37:48+09:00",
+  "generated_at": "2026-12-24T07:24:23+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -99,7 +99,7 @@
       "color": "#C9772A",
       "official_url": "https://magazines.akitashoten.co.jp/w-champion",
       "source_health": "ok",
-      "last_confirmed_on": "2026-12-10"
+      "last_confirmed_on": "2026-12-24"
     },
     {
       "id": "young_jump",
@@ -1452,7 +1452,7 @@
       "date": "2026-12-24",
       "kind": "normal",
       "status": "confirmed",
-      "issue_label": null,
+      "issue_label": "新年No.4+5",
       "shift_reason": null,
       "sources": [
         {
@@ -1767,9 +1767,16 @@
       "edition": "print",
       "date": "2027-01-07",
       "kind": "normal",
-      "status": "unknown",
+      "status": "confirmed",
       "issue_label": null,
-      "shift_reason": null
+      "shift_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
+          "quote": "：夢枕獏、漫画：藤田勇利亜\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2027-01-06T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-12-24T07:24:11+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_jump",
