@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:24:23+09:00",
+  "generated_at": "2026-12-25T07:19:45+09:00",
   "window": {
     "from": "2026-11-01",
     "to": "2027-06-30"
@@ -1450,10 +1450,11 @@
       "magazine_id": "shonen_champion",
       "edition": "print",
       "date": "2026-12-24",
-      "kind": "normal",
+      "kind": "combined",
       "status": "confirmed",
       "issue_label": "新年No.4+5",
       "shift_reason": null,
+      "covers_until": "2027-01-03",
       "sources": [
         {
           "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
@@ -1607,10 +1608,19 @@
       "magazine_id": "shonen_champion",
       "edition": "print",
       "date": "2026-12-31",
-      "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
+      "kind": "skip",
+      "status": "confirmed",
+      "skip_reason": "combined",
+      "skip_note": "次号告知（2027-01-07 発売）から自動導出",
+      "resumes_on": "2027-01-07",
+      "resumes_unknown_reason": null,
+      "sources": [
+        {
+          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
+          "quote": "：夢枕獏、漫画：藤田勇利亜\\\"}],\\\"nextIssue\\\":{\\\"fieldId\\\":\\\"backNumber\\\",\\\"releaseDate\\\":\\\"2027-01-06T15:00:00.000Z\\\",\\\"previewImages\\\"",
+          "fetched_at": "2026-12-25T07:19:30+09:00"
+        }
+      ]
     },
     {
       "magazine_id": "young_jump",
