@@ -1,20 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:04:47+09:00",
+  "generated_at": "2027-01-01T07:56:42+09:00",
   "window": {
-    "from": "2026-11-01",
-    "to": "2027-06-30"
+    "from": "2026-12-01",
+    "to": "2027-07-31"
   },
   "holiday_coverage_until": "2027-11-23",
   "holidays": [
-    {
-      "date": "2026-11-03",
-      "name": "文化の日"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "勤労感謝の日"
-    },
     {
       "date": "2027-01-01",
       "name": "元日"
@@ -54,6 +46,10 @@
     {
       "date": "2027-05-05",
       "name": "こどもの日"
+    },
+    {
+      "date": "2027-07-19",
+      "name": "海の日"
     }
   ],
   "magazines": [
@@ -191,683 +187,6 @@
     }
   ],
   "releases": [
-    {
-      "magazine_id": "big_comic_spirits",
-      "edition": "print",
-      "date": "2026-11-02",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://bigcomicbros.net/wp-content/uploads/2026/10/spi2648_jigoyokoku-1.jpg",
-          "quote": "11月2日笼壳！",
-          "fetched_at": "2026-10-27T07:03:57+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "digital",
-      "date": "2026-11-02",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "print",
-      "date": "2026-11-02",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-          "quote": "スター 町田麗弥 カグラバチ 外薗 健 次号のジャンプ情報 2026年 49号 11/2(月)発売 特別定価：320円(税込) ●一部地域",
-          "fetched_at": "2026-10-26T05:07:52+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_magazine",
-      "edition": "print",
-      "date": "2026-11-02",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/11/02 NEW 2026/10/26 更新 S",
-          "fetched_at": "2026-10-26T05:08:06+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "jump_sq",
-      "edition": "print",
-      "date": "2026-11-04",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "12月特大号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
-          "quote": "ジャンプSQ.全連載作品無料試し読み 次号予告 ジャンプSQ.12月特大号 11月4日（水）発売!! 毎月４日発売 ◆特別定価 730円",
-          "fetched_at": "2026-10-02T07:06:47+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "digital",
-      "date": "2026-11-04",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-04",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://shonenmagazine.com/smaga",
-          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 49号 11月04日（水）発売予定！ \"> 運営会社 プライバシーポリ",
-          "fetched_at": "2026-10-28T06:35:38+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_sunday",
-      "edition": "print",
-      "date": "2026-11-04",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://websunday.net/sunday/next/",
-          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2026年 49 号 11月4日（水） 発売 ●価格：380円（税込） new-->",
-          "fetched_at": "2026-10-28T06:35:42+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_champion",
-      "edition": "print",
-      "date": "2026-11-05",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/w-champion/next",
-          "quote": "週刊少年チャンピオン 2026年No.48 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 週刊少年チャンピオン 2026年No.48 次号予告 毎週木曜日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 価格：本体 364 円+税 400 円（税込） 発売日 ：2026年10月29日 次 号 ：2026年11月5日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-10-29T06:59:46+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_jump",
-      "edition": "print",
-      "date": "2026-11-05",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "49号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://youngjump.jp/magazine/",
-          "quote": "ッド』 【月2連載】『シャドーハウス』 次号No.49は2026年11月5日（木）発売です!! ヤングジャンプ公式サイト 集英",
-          "fetched_at": "2026-10-27T07:03:55+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "gekkan_shonen_champion",
-      "edition": "print",
-      "date": "2026-11-06",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "12月特大号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/m-champion/next",
-          "quote": "月刊少年チャンピオン 2026年11月特大号 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 月刊少年チャンピオン 2026年11月特大号 次号予告 毎月6日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 特別定価：本体 682 円+税 750 円（税込） 発売日 ：2026年10月6日 次 号 ：2026年11月6日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-10-06T08:27:56+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "gekkan_shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-06",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "った件 【68日記 前編】 もっと見る 月刊少年マガジン 毎月6日更新 次回更新日： 2026/11/06 NEW 2026/10/06 更新 D",
-          "fetched_at": "2026-10-06T08:28:04+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "bessatsu_shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-09",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "12月号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://shonenmagazine.com/bmaga",
-          "quote": "歪みの虜 おーにじょうろく 試し読み 次号の別冊少年マガジン 別冊少年マガジン12月号 11月09日（月）発売予定！ \"> 運営会社 プライバシーポリ",
-          "fetched_at": "2026-10-08T07:25:14+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "big_comic_spirits",
-      "edition": "print",
-      "date": "2026-11-09",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://bigcomicbros.net/wp-content/uploads/2026/10/spi2649_jigokoku.jpg",
-          "quote": "11月9日兖壳！",
-          "fetched_at": "2026-11-02T06:28:42+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "digital",
-      "date": "2026-11-09",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "print",
-      "date": "2026-11-09",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-          "quote": "ルリドラゴン【電子版連載】 眞藤雅興 次号のジャンプ情報 2026年 50号 11/9(月)発売 特別定価：320円(税込) ●一部地域",
-          "fetched_at": "2026-11-02T06:28:30+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_magazine",
-      "edition": "print",
-      "date": "2026-11-09",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/11/09 NEW 2026/11/02 更新 S",
-          "fetched_at": "2026-11-02T06:28:46+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_champion",
-      "edition": "print",
-      "date": "2026-11-10",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/youngchampion/next",
-          "quote": "ヤングチャンピオン 2026年No.22 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 ヤングチャンピオン 2026年No.22 次号予告 毎月第2・第4火曜日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 特別定価：本体 445 円+税 490 円（税込） 発売日 ：2026年10月27日 次 号 ：2026年11月10日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-10-27T07:03:56+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "digital",
-      "date": "2026-11-11",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-11",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://shonenmagazine.com/smaga",
-          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 50号 11月11日（水）発売予定！ \"> 運営会社 プライバシーポリ",
-          "fetched_at": "2026-11-04T07:40:37+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_sunday",
-      "edition": "print",
-      "date": "2026-11-11",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://websunday.net/sunday/next/",
-          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2026年 50 号 11月11日（水） 発売 ●価格：380円（税込） 写らナイんで",
-          "fetched_at": "2026-11-04T07:40:40+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_champion",
-      "edition": "print",
-      "date": "2026-11-12",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/w-champion/next",
-          "quote": "週刊少年チャンピオン 2026年No.49 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 週刊少年チャンピオン 2026年No.49 次号予告 毎週木曜日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 価格：本体 364 円+税 400 円（税込） 発売日 ：2026年11月5日 次 号 ：2026年11月12日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-11-05T07:59:09+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_jump",
-      "edition": "print",
-      "date": "2026-11-12",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "50号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://youngjump.jp/magazine/",
-          "quote": "ーマーズ』 【シリーズ連載】『リアル』 次号No.50は2026年11月12日（木）発売です!! ヤングジャンプ公式サイト 集英",
-          "fetched_at": "2026-11-03T09:10:44+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "big_comic_spirits",
-      "edition": "print",
-      "date": "2026-11-16",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "51号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://bigcomicbros.net/wp-content/uploads/2026/10/spi2650_jigoyokoku.jpg",
-          "quote": "11月16日壳",
-          "fetched_at": "2026-11-09T06:28:09+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "digital",
-      "date": "2026-11-16",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "print",
-      "date": "2026-11-16",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "51号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-          "quote": "チ 外薗 健 カノンマスター 町田麗弥 次号のジャンプ情報 2026年 51号 11/16(月)発売 特別定価：320円(税込) ●一部地域",
-          "fetched_at": "2026-11-09T06:27:55+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_magazine",
-      "edition": "print",
-      "date": "2026-11-16",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/11/16 NEW 2026/11/09 更新 S",
-          "fetched_at": "2026-11-09T06:28:12+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "digital",
-      "date": "2026-11-18",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-18",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "51号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://shonenmagazine.com/smaga",
-          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 51号 11月18日（水）発売予定！ \"> 運営会社 プライバシーポリ",
-          "fetched_at": "2026-11-11T07:38:45+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_sunday",
-      "edition": "print",
-      "date": "2026-11-18",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "51号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://websunday.net/sunday/next/",
-          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2026年 51 号 11月18日（水） 発売 ●価格：380円（税込） ふたりバス",
-          "fetched_at": "2026-11-11T07:38:49+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_champion",
-      "edition": "print",
-      "date": "2026-11-19",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/w-champion/next",
-          "quote": "週刊少年チャンピオン 2026年No.50 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 週刊少年チャンピオン 2026年No.50 次号予告 毎週木曜日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 価格：本体 364 円+税 400 円（税込） 発売日 ：2026年11月12日 次 号 ：2026年11月19日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-11-12T08:50:06+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_jump",
-      "edition": "print",
-      "date": "2026-11-19",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "51号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://youngjump.jp/magazine/",
-          "quote": "ーマーズ』 【シリーズ連載】『リアル』 次号No.51は2026年11月19日（木）発売です!! ヤングジャンプ公式サイト 集英",
-          "fetched_at": "2026-11-10T09:58:29+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "big_comic_spirits",
-      "edition": "print",
-      "date": "2026-11-20",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": "holiday",
-      "shift_note": "11/23(勤労感謝の日)のため前週金曜に変更",
-      "sources": [
-        {
-          "url": "https://bigcomicbros.net/wp-content/uploads/2026/11/spi2651_jigoyokoku.jpg",
-          "quote": "11月20日尧壳",
-          "fetched_at": "2026-11-16T07:16:08+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "digital",
-      "date": "2026-11-23",
-      "kind": "normal",
-      "status": "predicted_watch",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "print",
-      "date": "2026-11-24",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": "holiday",
-      "shift_note": "11/23(勤労感謝の日)のため翌日に変更",
-      "sources": [
-        {
-          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-          "quote": "『ONE PIECE』 は休載です。 次号のジャンプ情報 2026年 52号 11/24(火)発売 特別定価：320円(税込) ●一部地域",
-          "fetched_at": "2026-11-16T07:15:56+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_magazine",
-      "edition": "print",
-      "date": "2026-11-24",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": "holiday",
-      "shift_note": "11/23(勤労感謝の日)のため翌日に変更",
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/11/24 NEW 2026/11/16 更新 だ",
-          "fetched_at": "2026-11-16T07:16:11+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "digital",
-      "date": "2026-11-25",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_magazine",
-      "edition": "print",
-      "date": "2026-11-25",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://shonenmagazine.com/smaga",
-          "quote": "し読み あひるの空 日向武史 試し読み 次号の週刊少年マガジン 週刊少年マガジン 52号 11月25日（水）発売予定！ \"> 運営会社 プライバシーポリ",
-          "fetched_at": "2026-11-18T09:11:07+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_sunday",
-      "edition": "print",
-      "date": "2026-11-25",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://websunday.net/sunday/next/",
-          "quote": "ップへ トップ > 少年サンデー 次号 次号のサンデー 2026年 52 号 11月25日（水） 発売 ●価格：380円（税込） MAJOR",
-          "fetched_at": "2026-11-18T09:11:11+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_champion",
-      "edition": "print",
-      "date": "2026-11-26",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://magazines.akitashoten.co.jp/w-champion/latest",
-          "quote": "\\\",\\\"$L1d\\\",null,{\\\"magazineData\\\":{\\\"id\\\":\\\"3253qwodn2f\\\",\\\"createdAt\\\":\\\"2026-11-19T15:03:34.317Z\\\",\\\"updatedAt\\\":\\\"2026-11-27T15:03:27.460Z\\\",\\\"publishedAt\\\":\\\"2026-11-19T15:03:34.317Z\\\",\\\"revisedAt\\\":\\\"2026-11-27T15:03:27.460Z\\\",\\\"contentsTemplate\\\":null,\\\"issueDetail\\\":{\\\"fieldId\\\":\\\"issueDetail\\\",\\\"year\\\":2026,\\\"issueNumber\\\":\\\"No.52\\\",\\\"issueNumberPattern\\\":[\\\"No\\\"]},\\\"issueNumber\\\":\\\"No.52\\\",\\\"publishDate\\\":\\\"2026-11-25T15:00:00.000Z\\\",\\\"price\\\":400,\\\"c",
-          "fetched_at": "2026-11-29T23:42:08+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_jump",
-      "edition": "print",
-      "date": "2026-11-26",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "52号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://youngjump.jp/magazine/",
-          "quote": "ーハウス』 【シリーズ連載】『リアル』 次号No.52は2026年11月26日（木）発売です!! ヤングジャンプ公式サイト 集英",
-          "fetched_at": "2026-11-17T10:16:31+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_champion",
-      "edition": "print",
-      "date": "2026-11-27",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": "other",
-      "shift_note": "次号告知より（予測 2026-11-24 → 告知 2026-11-27）",
-      "sources": [
-        {
-          "url": "https://www.akitashoten.co.jp/youngchampion/next",
-          "quote": "ヤングチャンピオン 2026年No.23 次号予告 | 秋田書店 秋田書店 AKITA SHOTEN since 1948 マンガで最高の出会い グローバルナビゲーション コミックス 雑誌 お知らせ オンラインショップ TOPへ戻る コミック・フロンティアの秋田書店 企業情報 採用情報 まんが賞 持ち込み窓口 雑誌 検索 ヤングチャンピオン 2026年No.23 次号予告 毎月第2・第4火曜日 発売 最新号 電子版 バックナンバー 次号予告 コミックス 特別価格：本体 509 円+税 560 円（税込） 発売日 ：2026年11月10日 次 号 ：2026年11月27日 Tweet 少年・青年コミック誌 週刊",
-          "fetched_at": "2026-11-10T09:58:30+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "big_comic_spirits",
-      "edition": "print",
-      "date": "2026-11-30",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "53号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://bigcomicbros.net/wp-content/uploads/2026/11/spi2623_jigoyokoku.jpg",
-          "quote": "11月30日凳壳",
-          "fetched_at": "2026-11-21T08:29:38+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "digital",
-      "date": "2026-11-30",
-      "kind": "normal",
-      "status": "predicted",
-      "issue_label": null,
-      "shift_reason": null
-    },
-    {
-      "magazine_id": "shonen_jump",
-      "edition": "print",
-      "date": "2026-11-30",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": "53号",
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-          "quote": "読切 4コマバンクシー すがぬまたつや 次号のジャンプ情報 2026年 53号 11/30(月)発売 特別定価：320円(税込) ●一部地域",
-          "fetched_at": "2026-11-24T12:35:58+09:00"
-        }
-      ]
-    },
-    {
-      "magazine_id": "young_magazine",
-      "edition": "print",
-      "date": "2026-11-30",
-      "kind": "normal",
-      "status": "confirmed",
-      "issue_label": null,
-      "shift_reason": null,
-      "sources": [
-        {
-          "url": "https://comic-days.com/magazine",
-          "quote": "ト 月刊少年シリウス 月刊少年マガジン ヤングマガジン 毎週月曜更新 次回更新日： 2026/11/30 NEW 2026/11/24 更新 S",
-          "fetched_at": "2026-11-24T12:36:13+09:00"
-        }
-      ]
-    },
     {
       "magazine_id": "shonen_magazine",
       "edition": "digital",
@@ -4201,6 +3520,406 @@
       "magazine_id": "shonen_sunday",
       "edition": "print",
       "date": "2027-06-30",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_champion",
+      "edition": "print",
+      "date": "2027-07-01",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_jump",
+      "edition": "print",
+      "date": "2027-07-01",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "jump_sq",
+      "edition": "print",
+      "date": "2027-07-02",
+      "kind": "normal",
+      "status": "predicted_watch",
+      "issue_label": null,
+      "shift_reason": "weekend",
+      "shift_note": "7/4(日)のため直前の平日に変更"
+    },
+    {
+      "magazine_id": "big_comic_spirits",
+      "edition": "print",
+      "date": "2027-07-05",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "digital",
+      "date": "2027-07-05",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "print",
+      "date": "2027-07-05",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_magazine",
+      "edition": "print",
+      "date": "2027-07-05",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "gekkan_shonen_champion",
+      "edition": "print",
+      "date": "2027-07-06",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "gekkan_shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-06",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "digital",
+      "date": "2027-07-07",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-07",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_sunday",
+      "edition": "print",
+      "date": "2027-07-07",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_champion",
+      "edition": "print",
+      "date": "2027-07-08",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_jump",
+      "edition": "print",
+      "date": "2027-07-08",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "bessatsu_shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-09",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "big_comic_spirits",
+      "edition": "print",
+      "date": "2027-07-12",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "digital",
+      "date": "2027-07-12",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "print",
+      "date": "2027-07-12",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_magazine",
+      "edition": "print",
+      "date": "2027-07-12",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_champion",
+      "edition": "print",
+      "date": "2027-07-13",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "digital",
+      "date": "2027-07-14",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-14",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_sunday",
+      "edition": "print",
+      "date": "2027-07-14",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_champion",
+      "edition": "print",
+      "date": "2027-07-15",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_jump",
+      "edition": "print",
+      "date": "2027-07-15",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "big_comic_spirits",
+      "edition": "print",
+      "date": "2027-07-16",
+      "kind": "normal",
+      "status": "predicted_watch",
+      "issue_label": null,
+      "shift_reason": "holiday",
+      "shift_note": "7/19(海の日)のため前週金曜に変更"
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "digital",
+      "date": "2027-07-19",
+      "kind": "normal",
+      "status": "predicted_watch",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "print",
+      "date": "2027-07-20",
+      "kind": "normal",
+      "status": "predicted_watch",
+      "issue_label": null,
+      "shift_reason": "holiday",
+      "shift_note": "7/19(海の日)のため翌日に変更"
+    },
+    {
+      "magazine_id": "young_magazine",
+      "edition": "print",
+      "date": "2027-07-20",
+      "kind": "normal",
+      "status": "predicted_watch",
+      "issue_label": null,
+      "shift_reason": "holiday",
+      "shift_note": "7/19(海の日)のため翌日に変更"
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "digital",
+      "date": "2027-07-21",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-21",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_sunday",
+      "edition": "print",
+      "date": "2027-07-21",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_champion",
+      "edition": "print",
+      "date": "2027-07-22",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_jump",
+      "edition": "print",
+      "date": "2027-07-22",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "big_comic_spirits",
+      "edition": "print",
+      "date": "2027-07-26",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "digital",
+      "date": "2027-07-26",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_jump",
+      "edition": "print",
+      "date": "2027-07-26",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_magazine",
+      "edition": "print",
+      "date": "2027-07-26",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_champion",
+      "edition": "print",
+      "date": "2027-07-27",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "digital",
+      "date": "2027-07-28",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_magazine",
+      "edition": "print",
+      "date": "2027-07-28",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_sunday",
+      "edition": "print",
+      "date": "2027-07-28",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "shonen_champion",
+      "edition": "print",
+      "date": "2027-07-29",
+      "kind": "normal",
+      "status": "predicted",
+      "issue_label": null,
+      "shift_reason": null
+    },
+    {
+      "magazine_id": "young_jump",
+      "edition": "print",
+      "date": "2027-07-29",
       "kind": "normal",
       "status": "predicted",
       "issue_label": null,
